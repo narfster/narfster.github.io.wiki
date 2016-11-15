@@ -1,4 +1,4 @@
 ## Hello Wiki
     int main(){
-printf("hello wiki");
-}
+    printf("hello wiki");
+    }
